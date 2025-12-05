@@ -1,0 +1,1 @@
+﻿namespace RailwayCRUD.Data{public static class DatabaseConfig{public static string ConnectionString="server=shuttle.proxy.rlwy.net;port=55777;database=railway;uid=root;password=SDLQKUSJlIfMecPXArtHEVbhswqmBHYJ;";}}
